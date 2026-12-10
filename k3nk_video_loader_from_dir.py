@@ -129,5 +129,5 @@ class K3NKVideoLoaderFromDir:
         return (imgs, masks, imgs.shape[0], video_info)
 
 
-NODE_CLASS_MAPPINGS        = {"K3NKVideoLoaderFromDir": K3NKVideoLoaderFromDir}
-NODE_DISPLAY_NAME_MAPPINGS = {"K3NKVideoLoaderFromDir": "Load Video Batch From Dir (K3NK)"}
+NODE_CLASS_MAPPINGS        = {}
+NODE_DISPLAY_NAME_MAPPINGS = {}

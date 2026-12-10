@@ -77,5 +77,5 @@ class K3NKTextLoaderFromDir:
         return (text, start_index, total, chosen)
 
 
-NODE_CLASS_MAPPINGS        = {"K3NKTextLoaderFromDir": K3NKTextLoaderFromDir}
-NODE_DISPLAY_NAME_MAPPINGS = {"K3NKTextLoaderFromDir": "Load Text From Dir (K3NK)"}
+NODE_CLASS_MAPPINGS        = {}
+NODE_DISPLAY_NAME_MAPPINGS = {}

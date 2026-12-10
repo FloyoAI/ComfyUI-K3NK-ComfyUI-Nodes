@@ -413,8 +413,8 @@ class K3NKImageGrab:
         return (image_batch, latent_batch_output, anchor_frame_output, 
                 "\n".join(filenames), "\n".join(full_paths), float(max(timestamps) if timestamps else time.time()))
 
-NODE_CLASS_MAPPINGS = {"K3NKImageGrab": K3NKImageGrab}
-NODE_DISPLAY_NAME_MAPPINGS = {"K3NKImageGrab": "K3NK Image Grab"}
+NODE_CLASS_MAPPINGS = {}
+NODE_DISPLAY_NAME_MAPPINGS = {}
 print("✅ K3NK Image Grab (WanVideoWrapper frame groups): Loaded")
 print("   - anchor_frame_index: selects a specific frame from the anchor file")
 print("   - batch_start_frame: starting FRAME GROUP index (0=first group, 1=second group, etc.)")
