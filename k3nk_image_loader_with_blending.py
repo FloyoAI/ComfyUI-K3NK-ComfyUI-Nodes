@@ -196,5 +196,5 @@ class K3NKImageLoaderWithBlending:
         return (output,)
 
 
-NODE_CLASS_MAPPINGS = {"K3NKImageLoaderWithBlending": K3NKImageLoaderWithBlending}
-NODE_DISPLAY_NAME_MAPPINGS = {"K3NKImageLoaderWithBlending": "K3NK Image Loader (Blending)"}
+NODE_CLASS_MAPPINGS = {}
+NODE_DISPLAY_NAME_MAPPINGS = {}

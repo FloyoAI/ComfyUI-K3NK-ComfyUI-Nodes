@@ -116,5 +116,5 @@ class K3NKVideoConcatSimple:
         return output_path
 
 
-NODE_CLASS_MAPPINGS = {"K3NKVideoConcatSimple": K3NKVideoConcatSimple}
-NODE_DISPLAY_NAME_MAPPINGS = {"K3NKVideoConcatSimple": "K3NK Video Concat Simple"}
+NODE_CLASS_MAPPINGS = {}
+NODE_DISPLAY_NAME_MAPPINGS = {}
